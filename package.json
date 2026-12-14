@@ -1,0 +1,24 @@
+{
+  "name": "@brajesh31-dev/opal-archive-ui",
+  "version": "1.0.0",
+  "type": "module",
+  "author": "Brajesh Kumar",
+  "license": "MIT",
+  "description": "Independent opalescent archival microfilm controls.",
+  "exports": {
+    ".": "./opal-archive-ui.js",
+    "./timeline": "./reel-timeline/reel-timeline.js",
+    "./loupe": "./frame-loupe/frame-loupe.js",
+    "./flags": "./review-flags/review-flags.js"
+  },
+  "files": [
+    "opal-archive-ui.js",
+    "reel-timeline/reel-timeline.js",
+    "frame-loupe/frame-loupe.js",
+    "review-flags/review-flags.js"
+  ],
+  "scripts": {
+    "test": "node --test tests/package.test.mjs",
+    "test:browser": "node tests/chromium.mjs"
+  }
+}
