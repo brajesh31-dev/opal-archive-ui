@@ -1,0 +1,12 @@
+{
+  "name": "@brajesh31-dev/opal-archive-ui-frame-loupe",
+  "version": "1.0.0",
+  "type": "module",
+  "author": "Brajesh Kumar",
+  "license": "MIT",
+  "description": "Frame loupe for archival interfaces.",
+  "exports": "./frame-loupe.js",
+  "files": [
+    "frame-loupe.js"
+  ]
+}
