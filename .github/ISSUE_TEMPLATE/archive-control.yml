@@ -1,0 +1,22 @@
+name: Archive control issue
+description: Report a timeline, magnifier, flags or package problem.
+title: "[Bug]: "
+body:
+  - type: dropdown
+    id: tool
+    attributes:
+      label: Instrument
+      options:
+        - Reel Timeline
+        - Frame Loupe
+        - Review Flags
+        - Gallery or package
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Reproduction and expected result
+      description: Include version, browser, input steps and reduced-motion setting. Use fictional records instead of sharing private content.
+    validations:
+      required: true
