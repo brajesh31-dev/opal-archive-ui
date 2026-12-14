@@ -48,11 +48,11 @@ class OpalTimeline extends HTMLElement{
  #visible(){return frames.filter(f=>this.#filter==="all"||f.type===this.#filter)}
  #current(){return frames.find(f=>f.id===this.#id)}
  #window(){const span=31/this.#zoom,start=lo(this.#focus-span/2,0,31-span);return [start,span]}
- #x(date){const [start,span]=this.#window();return 97+(date-start)*524/span}
- #date(e){const rect=this.#track.getBoundingClientRect();const [start,span]=this.#window();return start+lo(((e.clientX-rect.x)/rect.width*720-97)/524,0,1)*span}
+ #x(date){const [start,span]=this.#window();return 109+(date-start)*501/span}
+ #date(e){const rect=this.#track.getBoundingClientRect();const [start,span]=this.#window();return start+lo(((e.clientX-rect.x)/rect.width*720-109)/501,0,1)*span}
  #emit(reason){this.dispatchEvent(new CustomEvent("opal-select",{bubbles:true,composed:true,detail:{id:this.value,filter:this.filter,reason}}))}
- #pickFilter(raw,emit=true){this.#dropCapture();this.#filter=raw;const before=this.#id;if(!this.#visible().includes(this.#current()))this.#id=this.#visible()[0].id;this.#focus=this.#current().at;this.#buildRadios();this.#reflect();this.#rest();if(emit&&before!==this.#id)this.#emit("filter")}
- #pickZoom(raw){this.#dropCapture();this.#zoom=lo(Math.round(raw),1,3);this.#focus=this.#current().at;this.#reflect();this.#rest()}
+ #pickFilter(raw,emit=true){this.#dropCapture();this.#status.textContent="";this.#filter=raw;const before=this.#id;if(!this.#visible().includes(this.#current()))this.#id=this.#visible()[0].id;this.#focus=this.#current().at;this.#buildRadios();this.#reflect();this.#rest();if(emit&&before!==this.#id)this.#emit("filter")}
+ #pickZoom(raw){this.#dropCapture();this.#status.textContent="";this.#zoom=lo(Math.round(raw),1,3);this.#focus=this.#current().at;this.#reflect();this.#rest()}
  #buildRadios(){
   this.#radios.replaceChildren(...this.#visible().map(f=>{
    const label=this.ownerDocument.createElement("label"),r=this.ownerDocument.createElement("input");
@@ -61,7 +61,7 @@ class OpalTimeline extends HTMLElement{
  }
  #reflect(){this.#filterBox.value=this.#filter;this.#zoomBox.value=this.#zoom;for(const r of this.#radios.querySelectorAll("input"))r.checked=r.value===this.#id;this.#note.textContent=this.#current().title+" · "+this.#current().desc}
  #pick(f,emit,reason){
-  const old=this.#id;this.#id=f.id;const [start,span]=this.#window();if(f.at<start||f.at>start+span)this.#focus=f.at;
+  if(reason!=="pointer")this.#status.textContent="";const old=this.#id;this.#id=f.id;const [start,span]=this.#window();if(f.at<start||f.at>start+span)this.#focus=f.at;
   this.#reflect();this.#animate();if(emit&&old!==this.#id)this.#emit(reason)
  }
  #start(e){if(!e.isPrimary||e.button!==0||this.#drag)return;cancelAnimationFrame(this.#raf);this.#drag={id:e.pointerId,x:e.clientX,y:e.clientY,dir:0,frame:null};this.#track.setPointerCapture(e.pointerId)}
