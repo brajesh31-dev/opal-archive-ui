@@ -1,0 +1,632 @@
+List,Row,Requested item,Disposition,Evidence path,Rationale
+Master,1,README.md,Improve,README.md,This maintained Opal Archive path covers the purpose without a duplicate.
+Master,2,LICENSE,Keep,LICENSE,This maintained Opal Archive path covers the purpose without a duplicate.
+Master,3,SECURITY.md,Keep,SECURITY.md,This maintained Opal Archive path covers the purpose without a duplicate.
+Master,4,CONTRIBUTING.md,Improve,CONTRIBUTING.md,This maintained Opal Archive path covers the purpose without a duplicate.
+Master,5,CODE_OF_CONDUCT.md,Add,CODE_OF_CONDUCT.md,This maintained Opal Archive path covers the purpose without a duplicate.
+Master,6,CHANGELOG.md,Keep,CHANGELOG.md,This maintained Opal Archive path covers the purpose without a duplicate.
+Master,7,SUPPORT.md,Add,SUPPORT.md,This maintained Opal Archive path covers the purpose without a duplicate.
+Master,8,ROADMAP.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,9,AUTHORS.md,Not applicable,,"Keep the actual authorship, MIT terms and notices; no new persona, ownership role or duplicate listing is needed."
+Master,10,CONTRIBUTORS.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,11,MAINTAINERS.md,Not applicable,,"Keep the actual authorship, MIT terms and notices; no new persona, ownership role or duplicate listing is needed."
+Master,12,GOVERNANCE.md,Not applicable,,"Keep the actual authorship, MIT terms and notices; no new persona, ownership role or duplicate listing is needed."
+Master,13,CREDITS.md,Not applicable,,"Keep the actual authorship, MIT terms and notices; no new persona, ownership role or duplicate listing is needed."
+Master,14,NOTICE,Keep,NOTICE,This maintained Opal Archive path covers the purpose without a duplicate.
+Master,15,THIRD_PARTY_NOTICES.md,Not applicable,,"Keep the actual authorship, MIT terms and notices; no new persona, ownership role or duplicate listing is needed."
+Master,16,CITATION.cff,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,17,ACCESSIBILITY.md,Keep,ACCESSIBILITY.md,This maintained Opal Archive path covers the purpose without a duplicate.
+Master,18,PRIVACY.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,19,DISCLAIMER.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,20,COMPATIBILITY.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,21,VERSION,Keep,package.json,This maintained Opal Archive path covers the purpose without a duplicate.
+Master,22,INSTALL.md,Improve,README.md,This maintained Opal Archive path covers the purpose without a duplicate.
+Master,23,QUICKSTART.md,Improve,README.md,This maintained Opal Archive path covers the purpose without a duplicate.
+Master,24,.gitignore,Keep,.gitignore,This maintained Opal Archive path covers the purpose without a duplicate.
+Master,25,.gitattributes,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,26,.editorconfig,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,27,.env.example,Not applicable,,"These three static instruments use fictional records and no API, stored archive data, infrastructure deployment or runtime secrets."
+Master,28,.env.test.example,Not applicable,,"These three static instruments use fictional records and no API, stored archive data, infrastructure deployment or runtime secrets."
+Master,29,.prettierrc.json,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,30,.prettierignore,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,31,eslint.config.js,Not applicable,,"No unadopted build, lint or coverage system. Existing native modules, package contracts and browser checks cover the maintained development flow."
+Master,32,tsconfig.json,Not applicable,,"No unadopted build, lint or coverage system. Existing native modules, package contracts and browser checks cover the maintained development flow."
+Master,33,tsconfig.build.json,Not applicable,,"No unadopted build, lint or coverage system. Existing native modules, package contracts and browser checks cover the maintained development flow."
+Master,34,jsconfig.json,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,35,.markdownlint.json,Not applicable,,"No unadopted build, lint or coverage system. Existing native modules, package contracts and browser checks cover the maintained development flow."
+Master,36,.yamllint.yml,Not applicable,,"No unadopted build, lint or coverage system. Existing native modules, package contracts and browser checks cover the maintained development flow."
+Master,37,.stylelintrc.json,Not applicable,,"No unadopted build, lint or coverage system. Existing native modules, package contracts and browser checks cover the maintained development flow."
+Master,38,commitlint.config.js,Not applicable,,"No unadopted build, lint or coverage system. Existing native modules, package contracts and browser checks cover the maintained development flow."
+Master,39,.lintstagedrc.json,Not applicable,,"No unadopted build, lint or coverage system. Existing native modules, package contracts and browser checks cover the maintained development flow."
+Master,40,.npmrc,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,41,.npmignore,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,42,.nvmrc,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,43,.node-version,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,44,.python-version,Not applicable,,"The microfilm timeline and illustrative crop are deterministic UI, not a model, corpus, experiment, or Python project."
+Master,45,.dockerignore,Not applicable,,"These three static instruments use fictional records and no API, stored archive data, infrastructure deployment or runtime secrets."
+Master,46,.mailmap,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,47,.pre-commit-config.yaml,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,48,.vscode/settings.json,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,49,.vscode/extensions.json,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,50,.vscode/launch.json,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,51,.vscode/tasks.json,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,52,.github/CODEOWNERS,Not applicable,,"Use the existing archive form, PR template and security reporting route instead of adding another unsupported moderation or triage file."
+Master,53,.github/FUNDING.yml,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,54,.github/dependabot.yml,Keep,.github/dependabot.yml,This maintained Opal Archive path covers the purpose without a duplicate.
+Master,55,.github/renovate.json,Not applicable,,"No unadopted build, lint or coverage system. Existing native modules, package contracts and browser checks cover the maintained development flow."
+Master,56,.github/PULL_REQUEST_TEMPLATE.md,Add,.github/pull_request_template.md,This maintained Opal Archive path covers the purpose without a duplicate.
+Master,57,.github/ISSUE_TEMPLATE/config.yml,Not applicable,,"Use the existing archive form, PR template and security reporting route instead of adding another unsupported moderation or triage file."
+Master,58,.github/ISSUE_TEMPLATE/bug_report.yml,Keep,.github/ISSUE_TEMPLATE/archive-control.yml,This maintained Opal Archive path covers the purpose without a duplicate.
+Master,59,.github/ISSUE_TEMPLATE/feature_request.yml,Not applicable,,"Use the existing archive form, PR template and security reporting route instead of adding another unsupported moderation or triage file."
+Master,60,.github/ISSUE_TEMPLATE/documentation.yml,Not applicable,,"Use the existing archive form, PR template and security reporting route instead of adding another unsupported moderation or triage file."
+Master,61,.github/ISSUE_TEMPLATE/performance.yml,Not applicable,,"Use the existing archive form, PR template and security reporting route instead of adding another unsupported moderation or triage file."
+Master,62,.github/ISSUE_TEMPLATE/accessibility.yml,Keep,.github/ISSUE_TEMPLATE/archive-control.yml,This maintained Opal Archive path covers the purpose without a duplicate.
+Master,63,.github/ISSUE_TEMPLATE/question.yml,Not applicable,,"Use the existing archive form, PR template and security reporting route instead of adding another unsupported moderation or triage file."
+Master,64,.github/ISSUE_TEMPLATE/enhancement.yml,Not applicable,,"Use the existing archive form, PR template and security reporting route instead of adding another unsupported moderation or triage file."
+Master,65,.github/labeler.yml,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,66,.github/release.yml,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,67,.github/labels.yml,Not applicable,,"Use the existing archive form, PR template and security reporting route instead of adding another unsupported moderation or triage file."
+Master,68,.github/copilot-instructions.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,69,.github/DISCUSSION_TEMPLATE/ideas.yml,Not applicable,,"Use the existing archive form, PR template and security reporting route instead of adding another unsupported moderation or triage file."
+Master,70,.github/DISCUSSION_TEMPLATE/q-and-a.yml,Not applicable,,"Use the existing archive form, PR template and security reporting route instead of adding another unsupported moderation or triage file."
+Master,71,docs/README.md,Improve,README.md,This maintained Opal Archive path covers the purpose without a duplicate.
+Master,72,docs/OVERVIEW.md,Improve,README.md,This maintained Opal Archive path covers the purpose without a duplicate.
+Master,73,docs/FEATURES.md,Improve,README.md,This maintained Opal Archive path covers the purpose without a duplicate.
+Master,74,docs/GETTING_STARTED.md,Improve,README.md,This maintained Opal Archive path covers the purpose without a duplicate.
+Master,75,docs/INSTALLATION.md,Improve,README.md,This maintained Opal Archive path covers the purpose without a duplicate.
+Master,76,docs/QUICK_START.md,Improve,README.md,This maintained Opal Archive path covers the purpose without a duplicate.
+Master,77,docs/USAGE.md,Keep,docs/API.md,This maintained Opal Archive path covers the purpose without a duplicate.
+Master,78,docs/CONFIGURATION.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,79,docs/REQUIREMENTS.md,Keep,docs/VERIFICATION.md,This maintained Opal Archive path covers the purpose without a duplicate.
+Master,80,docs/FAQ.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,81,docs/TROUBLESHOOTING.md,Add,SUPPORT.md,This maintained Opal Archive path covers the purpose without a duplicate.
+Master,82,docs/GLOSSARY.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,83,docs/LIMITATIONS.md,Improve,docs/ARCHITECTURE.md,This maintained Opal Archive path covers the purpose without a duplicate.
+Master,84,docs/KNOWN_ISSUES.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,85,docs/COMPATIBILITY.md,Keep,ACCESSIBILITY.md,This maintained Opal Archive path covers the purpose without a duplicate.
+Master,86,docs/architecture/ARCHITECTURE.md,Improve,docs/ARCHITECTURE.md,This maintained Opal Archive path covers the purpose without a duplicate.
+Master,87,docs/architecture/SYSTEM_DESIGN.md,Improve,docs/ARCHITECTURE.md,This maintained Opal Archive path covers the purpose without a duplicate.
+Master,88,docs/architecture/PROJECT_STRUCTURE.md,Improve,docs/ARCHITECTURE.md,This maintained Opal Archive path covers the purpose without a duplicate.
+Master,89,docs/architecture/DATA_FLOW.md,Improve,docs/ARCHITECTURE.md,This maintained Opal Archive path covers the purpose without a duplicate.
+Master,90,docs/architecture/COMPONENT_DIAGRAM.md,Improve,docs/ARCHITECTURE.md,This maintained Opal Archive path covers the purpose without a duplicate.
+Master,91,docs/architecture/SEQUENCE_DIAGRAMS.md,Improve,docs/ARCHITECTURE.md,This maintained Opal Archive path covers the purpose without a duplicate.
+Master,92,docs/architecture/DESIGN_PATTERNS.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,93,docs/architecture/TECHNOLOGY_STACK.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,94,docs/architecture/DEPENDENCIES.md,Improve,docs/ARCHITECTURE.md,This maintained Opal Archive path covers the purpose without a duplicate.
+Master,95,docs/architecture/DATABASE_SCHEMA.md,Not applicable,,"These three static instruments use fictional records and no API, stored archive data, infrastructure deployment or runtime secrets."
+Master,96,docs/architecture/STATE_MANAGEMENT.md,Improve,docs/ARCHITECTURE.md,This maintained Opal Archive path covers the purpose without a duplicate.
+Master,97,docs/architecture/INTEGRATIONS.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,98,docs/architecture/SCALABILITY.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,99,docs/architecture/TRADE_OFFS.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,100,docs/adr/README.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,101,docs/adr/0001-initial-architecture.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,102,docs/adr/template.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,103,docs/development/DEVELOPMENT.md,Improve,CONTRIBUTING.md,This maintained Opal Archive path covers the purpose without a duplicate.
+Master,104,docs/development/LOCAL_SETUP.md,Improve,CONTRIBUTING.md,This maintained Opal Archive path covers the purpose without a duplicate.
+Master,105,docs/development/CODING_STANDARDS.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,106,docs/development/STYLE_GUIDE.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,107,docs/development/BRANCHING_STRATEGY.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,108,docs/development/COMMIT_CONVENTIONS.md,Improve,CONTRIBUTING.md,This maintained Opal Archive path covers the purpose without a duplicate.
+Master,109,docs/development/BUILD_PROCESS.md,Improve,tools/build.mjs,This maintained Opal Archive path covers the purpose without a duplicate.
+Master,110,docs/development/DEBUGGING.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,111,docs/development/ENVIRONMENT_VARIABLES.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,112,docs/development/DEPENDENCY_MANAGEMENT.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,113,docs/development/CODE_REVIEW.md,Improve,CONTRIBUTING.md,This maintained Opal Archive path covers the purpose without a duplicate.
+Master,114,docs/development/WORKFLOWS.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,115,docs/development/AUTOMATION.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,116,docs/development/MAINTENANCE.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,117,docs/development/EXTENDING_THE_PROJECT.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,118,docs/api/README.md,Keep,docs/API.md,This maintained Opal Archive path covers the purpose without a duplicate.
+Master,119,docs/api/API_REFERENCE.md,Keep,docs/API.md,This maintained Opal Archive path covers the purpose without a duplicate.
+Master,120,docs/api/ENDPOINTS.md,Not applicable,,"These three static instruments use fictional records and no API, stored archive data, infrastructure deployment or runtime secrets."
+Master,121,docs/api/AUTHENTICATION.md,Not applicable,,"These three static instruments use fictional records and no API, stored archive data, infrastructure deployment or runtime secrets."
+Master,122,docs/api/AUTHORIZATION.md,Not applicable,,"Keep the actual authorship, MIT terms and notices; no new persona, ownership role or duplicate listing is needed."
+Master,123,docs/api/ERROR_CODES.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,124,docs/api/RATE_LIMITS.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,125,docs/api/REQUEST_EXAMPLES.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,126,docs/api/RESPONSE_EXAMPLES.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,127,docs/api/WEBHOOKS.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,128,docs/api/VERSIONING.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,129,docs/api/SDK.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,130,docs/api/openapi.yaml,Not applicable,,"These three static instruments use fictional records and no API, stored archive data, infrastructure deployment or runtime secrets."
+Master,131,docs/design/DESIGN_SYSTEM.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,132,docs/design/COMPONENTS.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,133,docs/design/DESIGN_TOKENS.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,134,docs/design/COLOR_PALETTE.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,135,docs/design/TYPOGRAPHY.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,136,docs/design/SPACING.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,137,docs/design/ANIMATIONS.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,138,docs/design/THEMING.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,139,docs/design/RESPONSIVE_DESIGN.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,140,docs/design/ACCESSIBILITY.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,141,docs/design/KEYBOARD_NAVIGATION.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,142,docs/design/BROWSER_SUPPORT.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,143,docs/design/ICONOGRAPHY.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,144,docs/design/BRAND_GUIDELINES.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,145,docs/design/COMPONENT_USAGE.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,146,docs/design/CUSTOMIZATION.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,147,docs/design/USER_EXPERIENCE.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,148,docs/security/SECURITY_ARCHITECTURE.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,149,docs/security/THREAT_MODEL.md,Not applicable,,"The microfilm timeline and illustrative crop are deterministic UI, not a model, corpus, experiment, or Python project."
+Master,150,docs/security/VULNERABILITY_REPORTING.md,Keep,SECURITY.md,This maintained Opal Archive path covers the purpose without a duplicate.
+Master,151,docs/security/SECURITY_CHECKLIST.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,152,docs/security/SECURITY_HARDENING.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,153,docs/security/SECRET_MANAGEMENT.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,154,docs/security/DATA_PROTECTION.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,155,docs/security/INCIDENT_RESPONSE.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,156,docs/security/SECURITY_TESTING.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,157,docs/security/DEPENDENCY_SECURITY.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,158,docs/security/SUPPLY_CHAIN_SECURITY.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,159,docs/security/PERMISSIONS.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,160,docs/security/SECURITY_ADVISORIES.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,161,docs/legal/LICENSE_POLICY.md,Not applicable,,"Keep the actual authorship, MIT terms and notices; no new persona, ownership role or duplicate listing is needed."
+Master,162,docs/legal/COMPLIANCE.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,163,.github/codeql/codeql-config.yml,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,164,.gitleaks.toml,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,165,.trivyignore,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,166,.semgrep.yml,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,167,.osv-scanner.toml,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,168,sbom.spdx.json,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,169,sbom.cyclonedx.json,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,170,public/.well-known/security.txt,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,171,tests/unit/,Keep,tests/package.test.mjs,This maintained Opal Archive path covers the purpose without a duplicate.
+Master,172,tests/integration/,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,173,tests/e2e/,Keep,tests/chromium.mjs,This maintained Opal Archive path covers the purpose without a duplicate.
+Master,174,tests/component/,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,175,tests/api/,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,176,tests/security/,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,177,tests/performance/,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,178,tests/accessibility/,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,179,tests/visual/,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,180,tests/regression/,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,181,tests/smoke/,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,182,tests/sanity/,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,183,tests/compatibility/,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,184,tests/responsive/,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,185,tests/load/,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,186,tests/stress/,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,187,tests/contract/,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,188,tests/property/,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,189,tests/mutation/,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,190,tests/fuzz/,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,191,tests/snapshot/,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,192,tests/fixtures/,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,193,tests/mocks/,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,194,tests/helpers/,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,195,tests/benchmarks/,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,196,tests/installation/,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,197,tests/package/,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,198,tests/deployment/,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,199,tests/README.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,200,tests/setup.ts,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,201,tests/global-setup.ts,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,202,tests/global-teardown.ts,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,203,vitest.config.ts,Not applicable,,"No unadopted build, lint or coverage system. Existing native modules, package contracts and browser checks cover the maintained development flow."
+Master,204,jest.config.js,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,205,playwright.config.ts,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,206,cypress.config.ts,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,207,pytest.ini,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,208,tox.ini,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,209,.coveragerc,Not applicable,,"No unadopted build, lint or coverage system. Existing native modules, package contracts and browser checks cover the maintained development flow."
+Master,210,codecov.yml,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,211,stryker.config.json,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,212,.lighthouserc.json,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,213,tests/load/k6.config.js,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,214,tests/load/artillery.yml,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,215,sonar-project.properties,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,216,docs/testing/TESTING.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,217,docs/testing/TEST_STRATEGY.md,Keep,docs/VERIFICATION.md,This maintained Opal Archive path covers the purpose without a duplicate.
+Master,218,docs/testing/TEST_PLAN.md,Keep,docs/VERIFICATION.md,This maintained Opal Archive path covers the purpose without a duplicate.
+Master,219,docs/testing/TEST_CASES.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,220,docs/testing/TEST_COVERAGE.md,Not applicable,,"No unadopted build, lint or coverage system. Existing native modules, package contracts and browser checks cover the maintained development flow."
+Master,221,docs/testing/QUALITY_ASSURANCE.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,222,docs/testing/BROWSER_TESTING.md,Keep,docs/VERIFICATION.md,This maintained Opal Archive path covers the purpose without a duplicate.
+Master,223,docs/testing/PERFORMANCE_TESTING.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,224,docs/testing/ACCESSIBILITY_TESTING.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,225,docs/testing/REGRESSION_TESTING.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,226,docs/testing/BENCHMARKS.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,227,docs/testing/ACCEPTANCE_CRITERIA.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,228,docs/testing/VERIFICATION.md,Keep,docs/VERIFICATION.md,This maintained Opal Archive path covers the purpose without a duplicate.
+Master,229,ci.yml,Keep,.github/workflows/pages.yml,This maintained Opal Archive path covers the purpose without a duplicate.
+Master,230,cd.yml,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,231,build.yml,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,232,lint.yml,Not applicable,,"No unadopted build, lint or coverage system. Existing native modules, package contracts and browser checks cover the maintained development flow."
+Master,233,format.yml,Not applicable,,"No unadopted build, lint or coverage system. Existing native modules, package contracts and browser checks cover the maintained development flow."
+Master,234,typecheck.yml,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,235,unit-tests.yml,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,236,integration-tests.yml,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,237,e2e-tests.yml,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,238,browser-tests.yml,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,239,coverage.yml,Not applicable,,"No unadopted build, lint or coverage system. Existing native modules, package contracts and browser checks cover the maintained development flow."
+Master,240,accessibility.yml,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,241,visual-regression.yml,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,242,performance.yml,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,243,lighthouse.yml,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,244,benchmark.yml,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,245,codeql.yml,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,246,security.yml,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,247,dependency-review.yml,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,248,secret-scanning.yml,Keep,.github/workflows/content-security.yml,This maintained Opal Archive path covers the purpose without a duplicate.
+Master,249,vulnerability-scan.yml,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,250,license-check.yml,Not applicable,,"Keep the actual authorship, MIT terms and notices; no new persona, ownership role or duplicate listing is needed."
+Master,251,sbom.yml,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,252,release.yml,Keep,.github/workflows/release.yml,This maintained Opal Archive path covers the purpose without a duplicate.
+Master,253,release-drafter.yml,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,254,publish-npm.yml,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,255,publish-pypi.yml,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,256,publish-jsr.yml,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,257,publish-docker.yml,Not applicable,,"These three static instruments use fictional records and no API, stored archive data, infrastructure deployment or runtime secrets."
+Master,258,publish-github-packages.yml,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,259,deploy-pages.yml,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,260,deploy-production.yml,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,261,deploy-preview.yml,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,262,docs.yml,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,263,storybook.yml,Not applicable,,"No unadopted build, lint or coverage system. Existing native modules, package contracts and browser checks cover the maintained development flow."
+Master,264,link-check.yml,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,265,markdown-check.yml,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,266,spellcheck.yml,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,267,pr-validation.yml,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,268,labeler.yml,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,269,stale.yml,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,270,auto-merge.yml,Not applicable,,"Use the existing archive form, PR template and security reporting route instead of adding another unsupported moderation or triage file."
+Master,271,cleanup.yml,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,272,health-check.yml,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,273,package-validation.yml,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,274,cross-platform.yml,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,275,provenance.yml,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,276,rollback.yml,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,277,scheduled-audit.yml,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,278,post-deployment-tests.yml,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,279,package.json,Keep,package.json,This maintained Opal Archive path covers the purpose without a duplicate.
+Master,280,package-lock.json,Keep,package-lock.json,This maintained Opal Archive path covers the purpose without a duplicate.
+Master,281,pnpm-lock.yaml,Not applicable,,"This project uses browser ES modules, npm and GitHub Pages, not a separate native or alternate-language toolchain."
+Master,282,yarn.lock,Not applicable,,"This project uses browser ES modules, npm and GitHub Pages, not a separate native or alternate-language toolchain."
+Master,283,bun.lock,Not applicable,,"This project uses browser ES modules, npm and GitHub Pages, not a separate native or alternate-language toolchain."
+Master,284,pnpm-workspace.yaml,Not applicable,,"This project uses browser ES modules, npm and GitHub Pages, not a separate native or alternate-language toolchain."
+Master,285,vite.config.ts,Not applicable,,"No unadopted build, lint or coverage system. Existing native modules, package contracts and browser checks cover the maintained development flow."
+Master,286,webpack.config.js,Not applicable,,"No unadopted build, lint or coverage system. Existing native modules, package contracts and browser checks cover the maintained development flow."
+Master,287,rollup.config.js,Not applicable,,"No unadopted build, lint or coverage system. Existing native modules, package contracts and browser checks cover the maintained development flow."
+Master,288,tsup.config.ts,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,289,babel.config.js,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,290,postcss.config.js,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,291,tailwind.config.js,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,292,next.config.js,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,293,astro.config.mjs,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,294,turbo.json,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,295,nx.json,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,296,Makefile,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,297,pyproject.toml,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,298,requirements.txt,Not applicable,,"The microfilm timeline and illustrative crop are deterministic UI, not a model, corpus, experiment, or Python project."
+Master,299,requirements-dev.txt,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,300,uv.lock,Not applicable,,"The microfilm timeline and illustrative crop are deterministic UI, not a model, corpus, experiment, or Python project."
+Master,301,Cargo.toml,Not applicable,,"This project uses browser ES modules, npm and GitHub Pages, not a separate native or alternate-language toolchain."
+Master,302,Cargo.lock,Not applicable,,"This project uses browser ES modules, npm and GitHub Pages, not a separate native or alternate-language toolchain."
+Master,303,go.mod,Not applicable,,"This project uses browser ES modules, npm and GitHub Pages, not a separate native or alternate-language toolchain."
+Master,304,go.sum,Not applicable,,"This project uses browser ES modules, npm and GitHub Pages, not a separate native or alternate-language toolchain."
+Master,305,pom.xml,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,306,build.gradle,Not applicable,,"This project uses browser ES modules, npm and GitHub Pages, not a separate native or alternate-language toolchain."
+Master,307,jsr.json,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,308,deno.json,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,309,RELEASING.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,310,MIGRATION.md,Not applicable,,"These three static instruments use fictional records and no API, stored archive data, infrastructure deployment or runtime secrets."
+Master,311,UPGRADING.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,312,DEPRECATION.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,313,docs/releases/RELEASE_PROCESS.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,314,docs/releases/RELEASE_CHECKLIST.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,315,docs/releases/VERSIONING.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,316,docs/releases/DISTRIBUTION.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,317,docs/releases/PUBLISHING_NPM.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,318,docs/releases/PUBLISHING_PYPI.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,319,docs/releases/PUBLISHING_JSR.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,320,docs/releases/PUBLISHING_DOCKER.md,Not applicable,,"These three static instruments use fictional records and no API, stored archive data, infrastructure deployment or runtime secrets."
+Master,321,docs/releases/GITHUB_RELEASES.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,322,docs/releases/ROLLBACK.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,323,docs/releases/BACKWARD_COMPATIBILITY.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,324,.changeset/config.json,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,325,.changeset/README.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,326,.releaserc.json,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,327,release-please-config.json,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,328,.release-please-manifest.json,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,329,.github/release-drafter.yml,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,330,.goreleaser.yml,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,331,docs/releases/ARTIFACT_SIGNING.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,332,docs/releases/PROVENANCE.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,333,Dockerfile,Not applicable,,"These three static instruments use fictional records and no API, stored archive data, infrastructure deployment or runtime secrets."
+Master,334,Dockerfile.dev,Not applicable,,"These three static instruments use fictional records and no API, stored archive data, infrastructure deployment or runtime secrets."
+Master,335,compose.yml,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,336,compose.prod.yml,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,337,vercel.json,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,338,netlify.toml,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,339,render.yaml,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,340,railway.toml,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,341,fly.toml,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,342,wrangler.toml,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,343,nginx.conf,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,344,Caddyfile,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,345,Procfile,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,346,public/CNAME,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,347,public/.nojekyll,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,348,.devcontainer/devcontainer.json,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,349,.devcontainer/Dockerfile,Not applicable,,"These three static instruments use fictional records and no API, stored archive data, infrastructure deployment or runtime secrets."
+Master,350,infra/terraform/main.tf,Not applicable,,"These three static instruments use fictional records and no API, stored archive data, infrastructure deployment or runtime secrets."
+Master,351,infra/terraform/variables.tf,Not applicable,,"These three static instruments use fictional records and no API, stored archive data, infrastructure deployment or runtime secrets."
+Master,352,infra/terraform/outputs.tf,Not applicable,,"These three static instruments use fictional records and no API, stored archive data, infrastructure deployment or runtime secrets."
+Master,353,infra/kubernetes/deployment.yaml,Not applicable,,"These three static instruments use fictional records and no API, stored archive data, infrastructure deployment or runtime secrets."
+Master,354,infra/kubernetes/service.yaml,Not applicable,,"These three static instruments use fictional records and no API, stored archive data, infrastructure deployment or runtime secrets."
+Master,355,infra/kubernetes/ingress.yaml,Not applicable,,"These three static instruments use fictional records and no API, stored archive data, infrastructure deployment or runtime secrets."
+Master,356,infra/kubernetes/configmap.yaml,Not applicable,,"These three static instruments use fictional records and no API, stored archive data, infrastructure deployment or runtime secrets."
+Master,357,infra/helm/Chart.yaml,Not applicable,,"These three static instruments use fictional records and no API, stored archive data, infrastructure deployment or runtime secrets."
+Master,358,infra/helm/values.yaml,Not applicable,,"These three static instruments use fictional records and no API, stored archive data, infrastructure deployment or runtime secrets."
+Master,359,docs/deployment/DEPLOYMENT.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,360,docs/deployment/GITHUB_PAGES.md,Improve,README.md,This maintained Opal Archive path covers the purpose without a duplicate.
+Master,361,docs/deployment/DOCKER.md,Not applicable,,"These three static instruments use fictional records and no API, stored archive data, infrastructure deployment or runtime secrets."
+Master,362,docs/deployment/CLOUD_DEPLOYMENT.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,363,docs/deployment/PRODUCTION_SETUP.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,364,docs/deployment/CI_CD.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,365,docs/deployment/DISASTER_RECOVERY.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,366,docs/deployment/BACKUP_RESTORE.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,367,docs/deployment/MONITORING.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,368,docs/deployment/HEALTH_CHECKS.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,369,public/robots.txt,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,370,public/sitemap.xml,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,371,public/manifest.webmanifest,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,372,public/favicon.ico,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,373,public/favicon.svg,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,374,public/apple-touch-icon.png,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,375,public/og-image.png,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,376,public/twitter-card.png,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,377,public/404.html,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,378,public/llms.txt,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,379,public/llms-full.txt,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,380,public/humans.txt,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,381,public/.well-known/assetlinks.json,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,382,assets/branding/logo.svg,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,383,assets/branding/logo-dark.svg,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,384,assets/branding/logo-light.svg,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,385,assets/branding/banner.png,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,386,assets/branding/social-preview.png,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,387,assets/branding/brand-kit.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,388,docs/marketing/SEO.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,389,docs/marketing/KEYWORDS.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,390,docs/marketing/PROJECT_DESCRIPTION.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,391,docs/marketing/ANNOUNCEMENT.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,392,docs/marketing/SHOWCASE.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,393,docs/marketing/PRESS_KIT.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,394,scripts/README.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,395,scripts/setup.sh,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,396,scripts/setup.ps1,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,397,scripts/bootstrap.mjs,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,398,scripts/build.mjs,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,399,scripts/test.mjs,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,400,scripts/lint.mjs,Not applicable,,"No unadopted build, lint or coverage system. Existing native modules, package contracts and browser checks cover the maintained development flow."
+Master,401,scripts/format.mjs,Not applicable,,"No unadopted build, lint or coverage system. Existing native modules, package contracts and browser checks cover the maintained development flow."
+Master,402,scripts/clean.mjs,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,403,scripts/validate.mjs,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,404,scripts/release.mjs,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,405,scripts/publish.mjs,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,406,scripts/deploy.mjs,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,407,scripts/rollback.mjs,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,408,scripts/generate-docs.mjs,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,409,scripts/generate-changelog.mjs,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,410,scripts/generate-sitemap.mjs,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,411,scripts/generate-sbom.mjs,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,412,scripts/check-links.mjs,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,413,scripts/check-dependencies.mjs,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,414,scripts/check-licenses.mjs,Not applicable,,"Keep the actual authorship, MIT terms and notices; no new persona, ownership role or duplicate listing is needed."
+Master,415,scripts/check-accessibility.mjs,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,416,scripts/check-performance.mjs,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,417,scripts/verify-build.mjs,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,418,scripts/verify-package.mjs,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,419,scripts/verify-deployment.mjs,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,420,scripts/verify-repository.mjs,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,421,scripts/health-check.mjs,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,422,scripts/backup.mjs,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,423,scripts/restore.mjs,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,424,scripts/update-metadata.mjs,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,425,scripts/benchmark.mjs,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,426,examples/README.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,427,examples/basic/,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,428,examples/advanced/,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,429,examples/react/,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,430,examples/vue/,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,431,examples/angular/,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,432,examples/svelte/,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,433,examples/nextjs/,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,434,examples/vanilla-js/,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,435,examples/typescript/,Not applicable,,"No unadopted build, lint or coverage system. Existing native modules, package contracts and browser checks cover the maintained development flow."
+Master,436,examples/custom-theme/,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,437,examples/integrations/,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,438,examples/full-application/,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,439,playground/README.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,440,playground/,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,441,demo/,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,442,showcase/,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,443,.storybook/main.ts,Not applicable,,"No unadopted build, lint or coverage system. Existing native modules, package contracts and browser checks cover the maintained development flow."
+Master,444,.storybook/preview.ts,Not applicable,,"No unadopted build, lint or coverage system. Existing native modules, package contracts and browser checks cover the maintained development flow."
+Master,445,.storybook/manager.ts,Not applicable,,"No unadopted build, lint or coverage system. Existing native modules, package contracts and browser checks cover the maintained development flow."
+Master,446,stories/,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,447,templates/,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,448,starter-kits/,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,449,docs/performance/PERFORMANCE.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,450,docs/performance/OPTIMIZATION.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,451,docs/performance/BUNDLE_SIZE.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,452,docs/performance/MEMORY_USAGE.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,453,docs/performance/CACHING.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,454,docs/performance/CORE_WEB_VITALS.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,455,docs/performance/PERFORMANCE_BUDGET.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,456,docs/operations/OBSERVABILITY.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,457,docs/operations/LOGGING.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,458,docs/operations/ALERTING.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,459,docs/operations/ERROR_HANDLING.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,460,docs/operations/SERVICE_LEVEL_OBJECTIVES.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,461,docs/operations/RUNBOOK.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,462,monitoring/prometheus.yml,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,463,monitoring/alertmanager.yml,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,464,monitoring/grafana/,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,465,monitoring/opentelemetry.yaml,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,466,size-limit.config.js,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,467,bundlesize.config.json,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,468,benchmarks/,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,469,performance-budget.json,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,470,reports/README.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,471,reports/CODE_AUDIT.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,472,reports/SECURITY_AUDIT.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,473,reports/DEPENDENCY_AUDIT.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,474,reports/LICENSE_AUDIT.md,Not applicable,,"Keep the actual authorship, MIT terms and notices; no new persona, ownership role or duplicate listing is needed."
+Master,475,reports/ACCESSIBILITY_AUDIT.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,476,reports/PERFORMANCE_AUDIT.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,477,reports/BROWSER_AUDIT.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,478,reports/RESPONSIVE_AUDIT.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,479,reports/SEO_AUDIT.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,480,reports/TEST_REPORT.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,481,reports/COVERAGE_REPORT.md,Not applicable,,"No unadopted build, lint or coverage system. Existing native modules, package contracts and browser checks cover the maintained development flow."
+Master,482,reports/BUILD_REPORT.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,483,reports/DEPLOYMENT_REPORT.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,484,reports/PACKAGE_VALIDATION.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,485,reports/COMPATIBILITY_REPORT.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,486,reports/RELEASE_VERIFICATION.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,487,reports/REPOSITORY_HEALTH.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,488,reports/FINAL_VERIFICATION.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,489,reports/QUALITY_SCORECARD.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,490,docs/community/COMMUNITY.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,491,docs/community/CONTRIBUTOR_GUIDE.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,492,docs/community/MAINTAINER_GUIDE.md,Not applicable,,"Keep the actual authorship, MIT terms and notices; no new persona, ownership role or duplicate listing is needed."
+Master,493,docs/community/FEATURE_PROPOSALS.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,494,docs/community/DECISION_PROCESS.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,495,docs/project/PROJECT_PLAN.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,496,docs/project/MILESTONES.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,497,docs/project/REQUIREMENTS.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,498,docs/project/RISK_REGISTER.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,499,docs/project/TECHNICAL_DEBT.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,500,docs/project/FUTURE_ENHANCEMENTS.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,501,docs/project/SUCCESS_CRITERIA.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,502,docs/project/PROJECT_STATUS.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,503,MODEL_CARD.md,Not applicable,,"The microfilm timeline and illustrative crop are deterministic UI, not a model, corpus, experiment, or Python project."
+Master,504,DATASET_CARD.md,Not applicable,,"These three static instruments use fictional records and no API, stored archive data, infrastructure deployment or runtime secrets."
+Master,505,docs/ml/METHODOLOGY.md,Not applicable,,"The microfilm timeline and illustrative crop are deterministic UI, not a model, corpus, experiment, or Python project."
+Master,506,docs/ml/DATA_PREPROCESSING.md,Not applicable,,"The microfilm timeline and illustrative crop are deterministic UI, not a model, corpus, experiment, or Python project."
+Master,507,docs/ml/FEATURE_ENGINEERING.md,Not applicable,,"The microfilm timeline and illustrative crop are deterministic UI, not a model, corpus, experiment, or Python project."
+Master,508,docs/ml/MODEL_ARCHITECTURE.md,Not applicable,,"The microfilm timeline and illustrative crop are deterministic UI, not a model, corpus, experiment, or Python project."
+Master,509,docs/ml/TRAINING.md,Not applicable,,"The microfilm timeline and illustrative crop are deterministic UI, not a model, corpus, experiment, or Python project."
+Master,510,docs/ml/EVALUATION.md,Not applicable,,"The microfilm timeline and illustrative crop are deterministic UI, not a model, corpus, experiment, or Python project."
+Master,511,docs/ml/REPRODUCIBILITY.md,Not applicable,,"The microfilm timeline and illustrative crop are deterministic UI, not a model, corpus, experiment, or Python project."
+Master,512,docs/ml/EXPERIMENTS.md,Not applicable,,"The microfilm timeline and illustrative crop are deterministic UI, not a model, corpus, experiment, or Python project."
+Master,513,docs/ml/ETHICAL_CONSIDERATIONS.md,Not applicable,,"The microfilm timeline and illustrative crop are deterministic UI, not a model, corpus, experiment, or Python project."
+Master,514,docs/ml/MODEL_LIMITATIONS.md,Not applicable,,"The microfilm timeline and illustrative crop are deterministic UI, not a model, corpus, experiment, or Python project."
+Master,515,docs/ml/INFERENCE.md,Not applicable,,"The microfilm timeline and illustrative crop are deterministic UI, not a model, corpus, experiment, or Python project."
+Master,516,data/README.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,517,models/README.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,518,notebooks/,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,519,experiments/,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,520,configs/training.yaml,Not applicable,,"The microfilm timeline and illustrative crop are deterministic UI, not a model, corpus, experiment, or Python project."
+Master,521,configs/inference.yaml,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,522,dvc.yaml,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,523,dvc.lock,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,524,params.yaml,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Master,525,tests/ml/,Not applicable,,"The microfilm timeline and illustrative crop are deterministic UI, not a model, corpus, experiment, or Python project."
+Supplement,1,docs/DESIGN_SYSTEM.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Supplement,2,docs/INTERACTION_SPEC.md,Improve,docs/ARCHITECTURE.md,This maintained Opal Archive path covers the purpose without a duplicate.
+Supplement,3,docs/ASSET_PIPELINE.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Supplement,4,docs/BROWSER_SUPPORT.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Supplement,5,docs/PERFORMANCE.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Supplement,6,docs/BUNDLE_BUDGET.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Supplement,7,docs/ERROR_REFERENCE.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Supplement,8,docs/CONFIG_REFERENCE.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Supplement,9,docs/SCHEMA_EVOLUTION.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Supplement,10,docs/LOCALIZATION.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Supplement,11,docs/DATA_RETENTION.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Supplement,12,docs/BACKUP_RESTORE.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Supplement,13,docs/INCIDENT_RESPONSE.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Supplement,14,docs/RESPONSIBLE_USE.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Supplement,15,"docs/MODEL_CARD.md, docs/DATASET_CARD.md",Not applicable,,"These three static instruments use fictional records and no API, stored archive data, infrastructure deployment or runtime secrets."
+Supplement,16,docs/REPRODUCIBILITY.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Supplement,17,openapi.yaml,Not applicable,,"These three static instruments use fictional records and no API, stored archive data, infrastructure deployment or runtime secrets."
+Supplement,18,schemas/*.schema.json,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Supplement,19,custom-elements.json,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Supplement,20,*.d.ts,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Supplement,21,"registry.json, r/*.json",Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Supplement,22,components/<name>/README.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Supplement,23,man/ or shell completions,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Supplement,24,"SHA256SUMS, sbom.spdx.json",Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Supplement,25,"public/robots.txt, public/sitemap.xml",Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Supplement,26,"public/site.webmanifest, public icons",Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Supplement,27,.github/ISSUE_TEMPLATE/accessibility.yml,Keep,.github/ISSUE_TEMPLATE/archive-control.yml,This maintained Opal Archive path covers the purpose without a duplicate.
+Supplement,28,.github/ISSUE_TEMPLATE/performance.yml,Not applicable,,"Use the existing archive form, PR template and security reporting route instead of adding another unsupported moderation or triage file."
+Supplement,29,.github/ISSUE_TEMPLATE/documentation.yml,Not applicable,,"Use the existing archive form, PR template and security reporting route instead of adding another unsupported moderation or triage file."
+Supplement,30,.github/ISSUE_TEMPLATE/integration.yml,Not applicable,,"Use the existing archive form, PR template and security reporting route instead of adding another unsupported moderation or triage file."
+Supplement,31,.github/release.yml,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Supplement,32,.github/labels.yml,Not applicable,,"Use the existing archive form, PR template and security reporting route instead of adding another unsupported moderation or triage file."
+Supplement,33,.github/workflows/accessibility.yml,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Supplement,34,.github/workflows/browser-matrix.yml,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Supplement,35,.github/workflows/visual-regression.yml,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Supplement,36,.github/workflows/package-smoke.yml,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Supplement,37,.github/workflows/artifact-verification.yml,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Supplement,38,.github/workflows/preview.yml,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Supplement,39,.github/workflows/live-smoke.yml,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Supplement,40,AGENTS.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Supplement,41,PROJECT_HANDOFF.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Supplement,42,.devcontainer/devcontainer.json,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Supplement,43,scripts/check.sh or scripts/check.py,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Supplement,44,"tests/fixtures/, tests/golden/",Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Supplement,45,"tests/contracts/, tests/migrations/",Not applicable,,"These three static instruments use fictional records and no API, stored archive data, infrastructure deployment or runtime secrets."
+Supplement,46,"benchmarks/, docs/BASELINES.md",Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Supplement,47,.node-version or .nvmrc,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Supplement,48,.python-version,Not applicable,,"The microfilm timeline and illustrative crop are deterministic UI, not a model, corpus, experiment, or Python project."
+Supplement,49,engines / packageManager in package.json,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Supplement,50,pnpm-workspace.yaml or npm workspaces,Not applicable,,"This project uses browser ES modules, npm and GitHub Pages, not a separate native or alternate-language toolchain."
+Supplement,51,.changeset/config.json,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Supplement,52,.npmignore or files in package.json,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Supplement,53,py.typed,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Supplement,54,MANIFEST.in,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Supplement,55,constraints.txt,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Supplement,56,config/defaults.example.toml,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Supplement,57,.dockerignore,Not applicable,,"These three static instruments use fictional records and no API, stored archive data, infrastructure deployment or runtime secrets."
+Supplement,58,docs/ENVIRONMENT_MATRIX.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Supplement,59,docs/DISTRIBUTION.md,Improve,README.md,This maintained Opal Archive path covers the purpose without a duplicate.
+Supplement,60,docs/VERSIONING.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Supplement,61,docs/RELEASE_CHECKLIST.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Supplement,62,docs/ROLLBACK.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Supplement,63,docs/DEPRECATIONS.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Supplement,64,docs/VERIFICATION.md,Keep,docs/VERIFICATION.md,This maintained Opal Archive path covers the purpose without a duplicate.
+Supplement,65,scripts/check-release-assets.py,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Supplement,66,scripts/check-links.mjs,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Supplement,67,scripts/check-package-exports.mjs,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Supplement,68,scripts/check-doc-examples.py,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Supplement,69,scripts/verify-live.mjs,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Supplement,70,docs/RELEASE_DOWNLOADS.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Supplement,71,docs/SECRETS_MANAGEMENT.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Supplement,72,docs/PERMISSION_MATRIX.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Supplement,73,docs/NETWORK_BOUNDARIES.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Supplement,74,docs/LOGGING.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Supplement,75,docs/SECURITY_DECISIONS.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Supplement,76,docs/DEPENDENCY_POLICY.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Supplement,77,docs/SECURITY_EXCEPTIONS.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Supplement,78,docs/DATA_INVENTORY.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Supplement,79,docs/ABUSE_REPORTING.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Supplement,80,docs/SERVICE_DEPENDENCIES.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Supplement,81,docs/MONITORING.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Supplement,82,docs/runbooks/,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Supplement,83,public/.well-known/security.txt,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Supplement,84,.gitleaks.toml or equivalent scanner config,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Supplement,85,docs/KEYBOARD_SHORTCUTS.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Supplement,86,docs/EMPTY_ERROR_LOADING_STATES.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Supplement,87,docs/CONTENT_GUIDELINES.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Supplement,88,docs/ASSET_ALT_TEXT.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Supplement,89,docs/REDUCED_MOTION.md,Keep,ACCESSIBILITY.md,This maintained Opal Archive path covers the purpose without a duplicate.
+Supplement,90,docs/INTERACTION_GALLERY.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Supplement,91,playwright.config.ts or equivalent,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Supplement,92,tests/a11y/,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Supplement,93,tests/visual/,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Supplement,94,tests/packaging/,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Supplement,95,tests/offline/,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Supplement,96,tests/fixtures/README.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Supplement,97,migrations/ and migrations/README.md,Not applicable,,"These three static instruments use fictional records and no API, stored archive data, infrastructure deployment or runtime secrets."
+Supplement,98,examples/minimal/,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Supplement,99,examples/integration/,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Supplement,100,docs/EXPORT_FORMATS.md,Not applicable,,"No unadopted build, lint or coverage system. Existing native modules, package contracts and browser checks cover the maintained development flow."
+Supplement,101,docs/REPLICATION_PACKAGE.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Supplement,102,data/README.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Supplement,103,models/README.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Supplement,104,docs/RESOURCE_REQUIREMENTS.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Supplement,105,docs/DESIGN_PROVENANCE.md,Not applicable,,No distinct maintained role for this file in a static three-instrument gallery; do not add filler or claim a nonexistent capability.
+Supplement,106,docs/PUBLICATION_STATUS.md,Improve,README.md,This maintained Opal Archive path covers the purpose without a duplicate.
